@@ -8,7 +8,6 @@ Check if you already have python3 installed. Open a terminal and input:
 If you do not receive a response, then follow the instruction found here. [Installing Python 3 on Mac OS X](http://docs.python-guide.org/en/latest/starting/install3/osx/)
 
 ## Step 2: Install GIT and download the files
- * The files can be stored anywhere on your machine, the following is just a suggestion. You will need the location of the stored files for step 5. 
 ***
 Install [GIT](https://git-scm.com/)
 
@@ -71,7 +70,7 @@ In the terminal input:
 
 The output is the location of python3. You will need this for the next step. In the terminal input:
 
-`crontab -e`
+`sudo crontab -e`
 
 Press the `down` arrow to move the the bottom of the document. Input:
 
@@ -86,5 +85,3 @@ Press the `down` arrow to move the the bottom of the document. Input:
 Replace `/usr/bin/python3` with the output from `which python3`
 
 Replace `USERNAME_HERE` with your username. Then in the terminal input:
-
-If you installed to a different location than the one specified in step 2, replace `/Users/USERNAME_HERE/` with that location.
