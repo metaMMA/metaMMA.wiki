@@ -1,6 +1,6 @@
 ## Step 1: Install Python 3 (any version)
  * Any version of python3 is required. [Download](https://www.python.org/downloads/) and install python3 through the website. Otherwise follow the instruction below to determine if it already installed.
-***
+
 Check if you already have python3 installed. Open a terminal and input:
 
 `which -a python3`
@@ -8,7 +8,7 @@ Check if you already have python3 installed. Open a terminal and input:
 If you do not receive a response, then follow the instruction found here. [Installing Python 3 on Mac OS X](http://docs.python-guide.org/en/latest/starting/install3/osx/)
 
 ## Step 2: Install GIT and download the files
-***
+
 Install [GIT](https://git-scm.com/)
 
 Open a terminal and input:
@@ -47,7 +47,7 @@ then open the file in a text editor to make the necessary corrections. Afterward
 `sudo chown root:root user_info.py`
 
 ## Step 4: Run the set-up scripts
-***
+
 In the terminal input:
 
 `python3 UFC.py` 
@@ -63,7 +63,7 @@ NOTE: Bellator.py will run for up to 6 minutes on this first run, because it has
 If you receive an error message while running either of the two previous commands, please copy the message and open an 'issue' on this page or email it to me.
 
 ## Step 5: Set-up the script automation
-***
+
 In the terminal input:
 
 `which -a python3`
