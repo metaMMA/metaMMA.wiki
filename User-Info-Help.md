@@ -1,4 +1,4 @@
-## This page explains in more detail the variable found in user_info.py.
+## This page explains in more detail the variables found in user_info.py.
 `windows = 2`
 
 If you are using windows as your operating system, change the variable from `2` to `1`. If you are not using windows as your operating system, change the variable from `2` to `0`.
