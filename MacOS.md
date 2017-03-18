@@ -17,7 +17,7 @@ Open a terminal and input:
 
 `cd .metaMMA/`
 
-`git clone https://github.com/MMAmeta/MMAmeta.git`
+`git clone https://github.com/metaMMA/metaMMA.git`
 
 ## Step 3: Update information about your setup
  * For more information about this file check out [[User Info Help]]
