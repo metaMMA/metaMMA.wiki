@@ -22,8 +22,6 @@ If you do not receive a response, then input:
 Will add instructions in the future, if needed.
 
 ## Step 2: Download the files
- * The files can be stored anywhere on your machine, the following is just a suggestion. You will need the location of the stored files for step 5. 
-
 ### Debian/*Ubuntu/Mint
 ***
 Open a terminal and input:
@@ -55,11 +53,11 @@ Update all of the information. Then input:
 
 `ctrl+x`
 
-then
+to save the changes, then
 
 `y`
 
-and hit `enter` to exit. To check that user_info.py has been properly updated, input:
+and hit `enter` to confirm and exit. To check that user_info.py has been properly updated, input:
 
 `python3 user_info.py`
 
@@ -97,9 +95,9 @@ Input:
 
 The output is the location of python3. You will need this for the next step. Input:
 
-`crontab -e`
+`sudo crontab -e`
 
-Press the `down` arrow to move the the bottom of the document. Input:
+If this is your first time running crontab as a super user, you may need to select the default text editor. Nano is generally easier to work with. Once you are inside the file,  press the `down` arrow to move the the bottom of the document. Input:
 
 `*/21 0-4 * * * /usr/bin/python3 /home/USERNAME_HERE/.MMAmeta/UFC.py`
 
@@ -115,10 +113,8 @@ Replace `USERNAME_HERE` with your username. Then input:
 
 `ctrl+x`
 
-then
+to save the changes, then
 
 `y`
 
-and hit `enter` to exit.
-
-If you installed to a different location than the one specified in step 2, replace `/home/USERNAME_HERE/` with that location.
+and hit `enter` to confirm and exit.
