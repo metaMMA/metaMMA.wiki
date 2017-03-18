@@ -1,5 +1,8 @@
 # How to follow these Instructions
-Go to step 1. Under this step, find your operating system and follow the instructions. Move onto the next step, find your operating system and follow the instructions. Repeat until you reach the end. Skip any unnecessary steps.
+1. Go to step 1.
+2. Under this step, find your operating system and follow the instructions.
+3. Move onto the next step, find your operating system and follow the instructions.
+4. Repeat until you reach the end. Skip any unnecessary steps.
 
 
 ## Step 1: Install Python 3 (any version)
