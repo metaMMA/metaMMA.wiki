@@ -26,11 +26,11 @@ Will add instructions in the future, if needed.
 ***
 Open a terminal and input:
 
-`mkdir .MMAmeta`
+`mkdir .metaMMA`
 
-`cd .MMAmeta/`
+`cd .metaMMA/`
 
-`git clone https://github.com/MMAmeta/MMAmeta.git`
+`git clone https://github.com/metaMMA/metaMMA.git`
 
 ### Other GNU/Linux Distributions
 Will add instructions in the future, if needed.
