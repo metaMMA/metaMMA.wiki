@@ -1,7 +1,7 @@
 ## Installation
- * [[Linux Installation]]
- * [[MacOS Installation]]
- * [[Windows Installation]]
+ * [[Linux]]
+ * [[MacOS]]
+ * [[Windows]]
 
 ## Other
  * [[User Info Help]]
