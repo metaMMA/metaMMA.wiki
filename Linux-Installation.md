@@ -1,7 +1,7 @@
 # How to follow these Instructions
 1. Go to step 1.
 2. Under this step, find your operating system and follow the instructions.
-3. Move onto the next step, find your operating system and follow the instructions.
+3. Under the next step, find your operating system and follow the instructions.
 4. Repeat until you reach the end. Skip any unnecessary steps.
 
 
@@ -110,6 +110,14 @@ Press the `down` arrow to move the the bottom of the document. Input:
 
 Replace `/usr/bin/python3` with the output from `which python3`
 
-Replace `USERNAME_HERE` with your username.
+Replace `USERNAME_HERE` with your username. Then input:
+
+`ctrl+x`
+
+then
+
+`y`
+
+and hit `enter` to exit.
 
 If you installed to a different location than the one specified in step 2, replace `/home/USERNAME_HERE/` with that location.
