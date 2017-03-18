@@ -15,3 +15,8 @@ If you do not receive a response, then install
 
 `sudo apt-get install python3`
 
+### Other GNU/Linux Distributions
+Will add instructions in the future, if needed.
+
+## Step 2: 
+
