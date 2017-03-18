@@ -38,6 +38,7 @@ Open a terminal and input:
 Will add instructions in the future, if needed.
 
 ## Step 3: Update information about your setup
+ * For more information about this file check out [[User Info Help]]
 ### Debian/*Ubuntu/Mint
 ***
 Protect the file that will contain your plex login credentials. Input:
