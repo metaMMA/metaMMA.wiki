@@ -13,7 +13,7 @@ If you are using macOS as your operating system, change the variable from `2` to
 ***
 `bellator = 0`
 
-If you are want MMAmeta to find metadata and move video files associated with Bellator, change this variable to `1`. Otherwise, leave this variable as `0` and do not change `b_destination`
+If you want MMAmeta to find meta-data and move video files associated with Bellator, change this variable to `1`. Otherwise, leave this variable as `0` and do not change `b_destination`
 ***
 `b_destination = '/media/QQQ/Bellator'`
 
@@ -37,7 +37,7 @@ Change this directory to a location on the SAME hard drive as `ufc_destination`,
 ***
 `done_dir = '/media/QQQ/done/'`
 
-Change this directory to the location your downloads are moved to once they are complete. MMAmeta will look here for the MMA video files that will be renamed and copied to the destination location that plex scrapes/indexes.
+Change this directory to the location where your downloads are moved to once they are complete. MMAmeta will look here for the MMA video files that will be renamed and copied to the destination location that plex scrapes/indexes.
 ***
 `plex_username = 'QQQ'`
 
