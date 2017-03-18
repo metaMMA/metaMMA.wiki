@@ -22,7 +22,7 @@ If you do not receive a response, then input:
 Will add instructions in the future, if needed.
 
 ## Step 2: Download the files
- * The files can be stored anywhere on your machine, the following is just a suggestion.
+ * The files can be stored anywhere on your machine, the following is just a suggestion. You will need the location of the stored files for step 5. 
 
 ### Debian/*Ubuntu/Mint
 ***
