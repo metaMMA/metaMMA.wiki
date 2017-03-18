@@ -13,16 +13,16 @@ Install [GIT](https://git-scm.com/)
 
 Open a terminal and input:
 
-`mkdir .MMAmeta`
+`mkdir .metaMMA`
 
-`cd .MMAmeta/`
+`cd .metaMMA/`
 
 `git clone https://github.com/MMAmeta/MMAmeta.git`
 
 ## Step 3: Update information about your setup
  * For more information about this file check out [[User Info Help]]
 
-Open `user_info.py` in your favorite text editor. The file will be in `Users/YOUR_USERNAME/.MMAmeta/`.
+Open `user_info.py` in your favorite text editor. The file will be in `Users/YOUR_USERNAME/.metaMMA/`.
 
 Update all of the information and save.
 
@@ -74,13 +74,13 @@ The output is the location of python3. You will need this for the next step. In 
 
 Press the `down` arrow to move the the bottom of the document. Input:
 
-`*/21 0-4 * * * /usr/bin/python3 /Users/USERNAME_HERE/.MMAmeta/UFC.py`
+`*/21 0-4 * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/UFC.py`
 
-`*/5 * * * * /usr/bin/python3 /Users/USERNAME_HERE/.MMAmeta/UFCmover.py`
+`*/5 * * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/UFCmover.py`
 
-`*/26 0-4 * * * /usr/bin/python3 /Users/USERNAME_HERE/.MMAmeta/Bellator.py`
+`*/26 0-4 * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/Bellator.py`
 
-`*/6 * * * * /usr/bin/python3 /Users/USERNAME_HERE/.MMAmeta/BellatorMover.py`
+`*/6 * * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/BellatorMover.py`
 
 Replace `/usr/bin/python3` with the output from `which python3`
 
