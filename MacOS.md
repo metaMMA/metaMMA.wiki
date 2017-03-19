@@ -70,7 +70,7 @@ In the terminal input:
 
 The output is the location of python3. You will need this for the next step. In the terminal input:
 
-`sudo crontab -e`
+`crontab -e`
 
 Press the `down` arrow to move the the bottom of the document. Input:
 
