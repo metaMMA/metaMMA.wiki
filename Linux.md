@@ -95,7 +95,7 @@ Input:
 
 The output is the location of python3. You will need this for the next step. Input:
 
-`sudo crontab -e`
+`crontab -e`
 
 If this is your first time running crontab as a super user, you may need to select the default text editor. Nano is generally easier to work with. Once you are inside the file,  press the `down` arrow to move the the bottom of the document. Input:
 
