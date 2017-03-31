@@ -1,18 +1,42 @@
 ## Step 1: Install Python 3.0+
- * Any version of Python 3.0+ is required. [Download](https://www.python.org/downloads/) and install python3 through the website. Otherwise follow the instruction below to determine if it already installed.
-
 Check if you already have python3 installed. Open `command prompt` and input:
 
-`python.exe`
+`py -3 --version`
 
-If you get a response, type `Ctrl+z` and hit `Enter` to exit python.
-If you do not receive a response or receive an error, then follow the instruction found here. [How to Install Python on Windows](https://www.howtogeek.com/197947/how-to-install-python-on-windows/)
+If you get a version number as a response, move on to step 2. If you do not receive a response or receive an error, then follow the instruction found here. [How to Install Python on Windows](https://www.howtogeek.com/197947/how-to-install-python-on-windows/) Any version of Python 3.0+ is required. [Download link](https://www.python.org/downloads/)
+
+Once installed, in `command prompt` input:
+
+`py -3 --version`
+
+to make sure Python is installed.
 
 ## Step 2: Install Git and download the files
+Check if you already have Git installed. Open `command prompt` and input:
 
-Install [Git](https://git-scm.com/), by downloading and running the installer. If you aren't planning on using Git frequently, you can hit the `next` button each time until the `install` button appears, then hit `install`
+`git --version`
 
-Open a command prompt. Make sure it has opened in your home directory (ususally C:\Users\username\) and input:
+If you get a version number as a response, move on to step 3. If you do not receive a response or receive an error,  then install [Git](https://git-scm.com/), by downloading and running the installer. If you aren't planning on using Git frequently, you can hit the `next` button each time until the `install` button appears, then hit `install`
+
+Once it is installed, you must edit the PATH. You can do this by 
+ * Right-Click on `My Computer` or `Computer` icon on your desktop or in your start menu
+ * Click `Propeties`
+ * Click on `Advanced System Settings`
+ * Click on `Environment Variables`
+ * Under `System variables`, look for the variable named `Path` and click `Edit...`
+ * If there is text in the text box, move to the end and add a semicolon followed by the path to Git:
+
+`;C:\Program Files\Git\`
+
+ * Hit `okay` `okay` `apply` and `okay`
+Once installed, in `command prompt` input:
+
+`git --version`
+
+to make sure git is installed.
+
+## Step 3: Download the metaMMA files
+Open a command prompt. Make sure it has opened in your home directory (usually C:\Users\username\) and input:
 
 `mkdir .metaMMA`
 
@@ -20,7 +44,7 @@ Open a command prompt. Make sure it has opened in your home directory (ususally 
 
 `git clone https://github.com/metaMMA/metaMMA.git`
 
-## Step 3: Update information about your setup
+## Step 4: Update information about your setup
  * For more information about this file check out [[user_info.py Help]]
 
 Open `user_info.py` in your favorite text editor (notepad.exe works well). The file will be in `C:\Users\YOUR_USERNAME\.metaMMA\`
@@ -39,7 +63,7 @@ If you made a mistake in the user_info.py file, open the file in a text editor t
 
 to make sure the errors have been corrected.
 
-## Step 4: Run the set-up script
+## Step 5: Run the set-up scripts
 In the command prompt input:
 
 `py -3 setup.py` 
@@ -54,7 +78,7 @@ NOTE: setup.py will run for up to 25 seconds per MMA promotion on the first run,
 
 If you receive an error message while running any of the four previous commands, please copy the message and open an 'issue' on this page or [send an email](mailto:metaMMAproject@gmail.com) to `metaMMAproject@gmail.com`
 
-## Step 5: Set-up the script automation
+## Step 6: Set-up the script automation
 In command prompt input:
 
 `python.exe`
