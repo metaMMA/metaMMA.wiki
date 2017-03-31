@@ -7,7 +7,7 @@ If you do not receive a response, then input:
 
 `sudo apt-get install python3`
 
-##Step 2: Install Git
+## Step 2: Install Git
 Open a terminal and input:
 
 `sudo apt-get install git-all`
