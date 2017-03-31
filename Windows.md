@@ -10,7 +10,7 @@ If you do not receive a response or receive an error, then follow the instructio
 
 ## Step 2: Install GIT and download the files
 
-Install [GIT](https://git-scm.com/), by downloading and running the installer. If you aren't planning on using Git frequently, you can hit the `next` button each time until the `install` button appears, then hit `install`
+Install [Git](https://git-scm.com/), by downloading and running the installer. If you aren't planning on using Git frequently, you can hit the `next` button each time until the `install` button appears, then hit `install`
 
 Open a command prompt. Make sure it has opened in your home directory (ususally C:\Users\username\) and input:
 
