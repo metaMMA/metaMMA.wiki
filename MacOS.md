@@ -1,17 +1,27 @@
 ## Step 1: Install Python 3.0+
- * Any version of python3 is required. [Download](https://www.python.org/downloads/) and install python3 through the website. Otherwise follow the instruction below to determine if it already installed.
-
-Check if you already have python3 installed. Open a terminal and input:
+Check if you already have Python 3.0+ installed. Open a terminal and input:
 
 `which -a python3`
 
-If you do not receive a response, then follow the instruction found here. [Installing Python 3 on Mac OS X](http://docs.python-guide.org/en/latest/starting/install3/osx/)
+If you do not receive a response, then follow the instruction found here. [Installing Python 3 on Mac OS X](http://docs.python-guide.org/en/latest/starting/install3/osx/). [Download link](https://www.python.org/downloads/). Once it's installed in the terminal input:
 
-## Step 2: Install GIT and download the files
+`which -a python3`
 
-Install [GIT](https://git-scm.com/)
+to make sure it has been installed.
 
-Open a terminal (make sure it has opened in your home directory) and input:
+## Step 2: Install Git and download the files
+Check if you already have Git installed. Open a terminal and input:
+
+`which -a git`
+
+If you do not receive a response, download and install from [link](https://git-scm.com/download/mac). Once it's installed in the terminal input:
+
+`which -a git`
+
+to make sure it has been installed.
+
+## Step 3: Download the program files
+Open a terminal. Make sure it has opened in your home directory (usually /Users/username/) and input:
 
 `mkdir .metaMMA`
 
@@ -19,7 +29,7 @@ Open a terminal (make sure it has opened in your home directory) and input:
 
 `git clone https://github.com/metaMMA/metaMMA.git`
 
-## Step 3: Update information about your setup
+## Step 4: Update information about your setup
  * For more information about this file check out [[user_info.py Help]]
 
 Open `user_info.py` in your favorite text editor. The file will be in `Users/YOUR_USERNAME/.metaMMA/`.
@@ -38,7 +48,7 @@ If you made a mistake in the user_info.py file, open the file in a text editor t
 
 to make sure the errors have been corrected.
 
-## Step 4: Run the set-up script
+## Step 5: Run the set-up script
 In the terminal input:
 
 `python3 setup.py` 
@@ -53,7 +63,7 @@ NOTE: setup.py will run for up to 25 seconds per MMA promotion on the first run,
 
 If you receive an error message while running any of the four previous commands, please copy the message and open an 'issue' on this page or [send an email](mailto:metaMMAproject@gmail.com) to `metaMMAproject@gmail.com`
 
-## Step 5: Set-up the script automation
+## Step 6: Set-up the script automation
 Input:
 
 `which python3`
