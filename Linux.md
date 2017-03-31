@@ -7,7 +7,12 @@ If you do not receive a response, then input:
 
 `sudo apt-get install python3`
 
-## Step 2: Download the files
+##Step 2: Install Git
+Open a terminal and input:
+
+`sudo apt-get install git-all`
+
+## Step 3: Download the files
 Open a terminal (make sure it has opened in your home directory) and input:
 
 `mkdir .metaMMA`
@@ -16,7 +21,7 @@ Open a terminal (make sure it has opened in your home directory) and input:
 
 `git clone https://github.com/metaMMA/metaMMA.git`
 
-## Step 3: Update information about your setup
+## Step 4: Update information about your setup
  * For more information about this file check out [[User Info Help]]
 
 Open `user_info.py` in your favorite text editor. We will use nano.
@@ -37,7 +42,7 @@ and hit `enter` to confirm and exit. To check that user_info.py has been properl
 
 It will return nothing if everything is formatted correctly, or return an error message with instructions on how to fix
 
-## Step 4: Run the set-up script
+## Step 5: Run the set-up script
 Input:
 
 `python3 setup.py` 
@@ -46,7 +51,7 @@ NOTE: setup.py will run for up to 25 seconds per MMA promotion ob the first run,
 
 If you receive an error message while running either of the two previous commands, please copy the message and open an 'issue' on this page or email it to me.
 
-## Step 5: Set-up the script automation
+## Step 6: Set-up the script automation
 Input:
 
 `which python3`
