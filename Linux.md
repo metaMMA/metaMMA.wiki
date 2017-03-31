@@ -8,7 +8,11 @@ If you do not receive a response, then input:
 `sudo apt-get install python3`
 
 ## Step 2: Install Git
-Open a terminal and input:
+Check if you already have Git installed. Open a terminal and input:
+
+`which git`
+
+If you do not receive a response, then input:
 
 `sudo apt-get install git-all`
 
@@ -22,7 +26,7 @@ Open a terminal (make sure it has opened in your home directory) and input:
 `git clone https://github.com/metaMMA/metaMMA.git`
 
 ## Step 4: Update information about your setup
- * For more information about this file check out [[User Info Help]]
+ * For more information about this file check out [[user_info.py Help]]
 
 Open `user_info.py` in your favorite text editor. We will use nano.
 
