@@ -6,4 +6,3 @@
 ## Other
  * [[user_info.py Help]]
  * [[FAQ]]
- * [[Screenshots]]
