@@ -21,7 +21,7 @@ If you do not receive a response, download and install from [link](https://git-s
 to make sure it has been installed.
 
 ## Step 3: Download the program files
-Open a terminal. Make sure it has opened in your home directory (usually /Users/username/) and input:
+Open a terminal. Make sure it has opened in your home directory (usually `/Users/YOUR_USERNAME/`) and input:
 
 `mkdir .metaMMA`
 
@@ -83,11 +83,11 @@ It will look like [this](https://www.howtogeek.com/wp-content/uploads/2011/12/20
 
 Press the `down` arrow to move the the very bottom of the document. Input:
 
-`1 0 * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/meta.py`
+`1 0 * * * /usr/bin/python3 /Users/YOUR_USERNAME/.metaMMA/meta.py`
 
-`*/5 * * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/mover.py`
+`*/5 * * * * /usr/bin/python3 /Users/YOUR_USERNAME/.metaMMA/mover.py`
 
-`1 14 * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/updater.py`
+`1 14 * * * /usr/bin/python3 /Users/YOUR_USERNAME/.metaMMA/updater.py`
 
 Then input (if using nano):
 
