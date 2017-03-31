@@ -13,12 +13,12 @@
  * Windows example `mma_destination = 'C:\\Users\\username\\MMA\\'`
  * NOTE: All windows paths require a double backslash `\\`, in place of each single backslash `\`
 
-`MMA_PROMOTION_NAME` x 8
+`MMA_PROMOTION_NAME_HERE` x 8
  * As of version 0.3, there are 8 differrent MMA promotions available.
  * If you would like this program attempt to scrape metadata for a promotion, change it's variable to `1`, otherwise leave it `0`
  * Example `UFC = 1`
 
-`MMA_PROMOTION_DESTINATION` x 8
+`MMA_PROMOTION_HERE_destination` x 8
  * If you changed `MMA = 1`, then you can ignore these 8 variables.
  * If you changed `MMA = 0`, and you changed an `MMA_PROMOTION_NAME` variable to `1`, then you must update each path.
  * This is the path to the individual MMA promotion directory.
