@@ -1,20 +1,20 @@
 ## Step 1: Install Python 3.0+
 Check if you already have python3 installed. Open `command prompt` and input:
 
-`py -3 --version`
+`py -3 --version` + `Enter`
 
 If you get a version number as a response, move on to step 2. If you do not receive a response or receive an error, then follow the instruction found here. [How to Install Python on Windows](https://www.howtogeek.com/197947/how-to-install-python-on-windows/) Any version of Python 3.0+ is required. [Download link](https://www.python.org/downloads/)
 
 Once installed, in `command prompt` input:
 
-`py -3 --version`
+`py -3 --version` + `Enter`
 
 to make sure Python is installed.
 
 ## Step 2: Install Git and download the files
 Check if you already have Git installed. Open `command prompt` and input:
 
-`git --version`
+`git --version` + `Enter`
 
 If you get a version number as a response, move on to step 3. If you do not receive a response or receive an error,  then install [Git](https://git-scm.com/), by downloading and running the installer. If you aren't planning on using Git frequently, you can hit the `next` button each time until the `install` button appears, then hit `install`
 
@@ -31,18 +31,18 @@ Once it is installed, you must edit the PATH. You can do this by
  * Hit `okay` `okay` `apply` and `okay`
 Once installed, in `command prompt` input:
 
-`git --version`
+`git --version` + `Enter`
 
 to make sure git is installed.
 
 ## Step 3: Download the metaMMA files
 Open a command prompt. Make sure it has opened in your home directory (usually `C:\Users\YOUR_USERNAME\`) and input:
 
-`mkdir .metaMMA`
+`mkdir .metaMMA` + `Enter`
 
-`cd .metaMMA/`
+`cd .metaMMA/` + `Enter`
 
-`git clone https://github.com/metaMMA/metaMMA.git`
+`git clone https://github.com/metaMMA/metaMMA.git` + `Enter`
 
 ## Step 4: Update information about your setup
  * For more information about this file check out [[user_info.py Help]]
@@ -53,26 +53,26 @@ Update all of the information and save.
 
 To check that user_info.py has been properly updated, in the command prompt input:
 
-`py -3 user_info.py`
+`py -3 user_info.py` + `Enter`
 
 It will return nothing if everything is formatted correctly, or return an error message with instructions on how to fix.
 
 If you made a mistake in the user_info.py file, open the file in a text editor to make the necessary corrections. In the command prompt input:
 
-`py -3 user_info.py`
+`py -3 user_info.py` + `Enter`
 
 to make sure the errors have been corrected.
 
 ## Step 5: Run the set-up scripts
 In the command prompt input:
 
-`py -3 setup.py` 
+`py -3 setup.py` + `Enter`
 
-`py -3 meta.py` 
+`py -3 meta. + `Enter`
 
-`py -3 mover.py` 
+`py -3 mover.py` + `Enter`
 
-`py -3 updater.py` 
+`py -3 updater.py` + `Enter`
 
 NOTE: setup.py will run for up to 25 seconds per MMA promotion on the first run, because it has a delay built in to prevent overloading servers with requests.
 
@@ -81,15 +81,15 @@ If you receive an error message while running any of the four previous commands,
 ## Step 6: Set-up the script automation
 In command prompt input:
 
-`python.exe`
+`python.exe` + `Enter`
 
-`import os, sys`
+`import os, sys` + `Enter`
 
-`os.path.dirname(sys.executable)`
+`os.path.dirname(sys.executable)` + `Enter`
 
 The output is the location of python3. You will need this for later in this step. Type:
 
-`Ctrl+z` and hit `Enter` to exit python
+`Ctrl+z` + `Enter` to exit python
 
 In the instructions below, if you see `YOUR_USERNAME`, replace it with your actual username. Go to the `start menu` and type in `Task Scheduler` and open the program.
 
