@@ -8,7 +8,7 @@ Check if you already have python3 installed. Open `command prompt` and input:
 If you get a response, type `Ctrl+z` and hit `Enter` to exit python.
 If you do not receive a response or receive an error, then follow the instruction found here. [How to Install Python on Windows](https://www.howtogeek.com/197947/how-to-install-python-on-windows/)
 
-## Step 2: Install GIT and download the files
+## Step 2: Install Git and download the files
 
 Install [Git](https://git-scm.com/), by downloading and running the installer. If you aren't planning on using Git frequently, you can hit the `next` button each time until the `install` button appears, then hit `install`
 
