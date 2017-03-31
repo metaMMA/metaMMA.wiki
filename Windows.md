@@ -71,6 +71,7 @@ Type:
 Go to the start menu and type in `Task Scheduler` and open the program.
 
 ### mover.py task
+***
 On the right side, click `Create Task...`
 
 On the `General` tab, name the task `mover` and add `mover` to description box. Then click `Run whether user is logged on or not`
@@ -96,6 +97,7 @@ Next to `Add arguments (optional):` add the path to the metaMMA script. It shoul
 We will repeat most of these steps for both `meta.py` and `updater.py`
 
 ### meta.py task
+***
 On the right side, click `Create Task...`
 
 On the `General` tab, name the task `meta` and add `meta` to description box. Then click `Run whether user is logged on or not`
@@ -115,6 +117,7 @@ Under `Program/script` input the path to python found earlier
 Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\username\.metaMMA\meta.py"` (make sure it is wrapped in quotation marks)
 
 ### updater.py task
+***
 On the right side, click `Create Task...`
 
 On the `General` tab, name the task `updater` and add `updater` to description box. Then click `Run whether user is logged on or not`
