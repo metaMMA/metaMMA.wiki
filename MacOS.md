@@ -39,7 +39,7 @@ If you made a mistake in the user_info.py file, open the file in a text editor t
 to make sure the errors have been corrected.
 
 ## Step 4: Run the set-up script
-In the terminal nput:
+In the terminal input:
 
 `python3 setup.py` 
 
