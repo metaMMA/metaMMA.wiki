@@ -68,9 +68,10 @@ Input:
 
 `crontab -e`
 
-If this is the first time opening crontab, you can select a default text editor (nano is the easiest)
+If this is the first time opening crontab, you can select a default text editor (nano is the easiest).
+It will look like [this](https://www.howtogeek.com/wp-content/uploads/2011/12/2011-12-22-14h26_41.png)
 
-Press the `down` arrow to move the the bottom of the document. Input:
+Press the `down` arrow to move the the very bottom of the document. Input:
 
 `1 0 * * * /usr/bin/python3 /home/USERNAME_HERE/.metaMMA/meta.py`
 
