@@ -94,6 +94,8 @@ Under `Program/script` input the path to python found earlier
 
 Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\username\.metaMMA\mover.py"` (make sure it is wrapped in quotation marks)
 
+Click `ok` and `ok`
+
 We will repeat most of these steps for both `meta.py` and `updater.py`
 
 ### meta.py task
@@ -116,6 +118,8 @@ Under `Program/script` input the path to python found earlier
 
 Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\username\.metaMMA\meta.py"` (make sure it is wrapped in quotation marks)
 
+Click `ok` and `ok`
+
 ### updater.py task
 ***
 On the right side, click `Create Task...`
@@ -135,6 +139,8 @@ Click `Actions` tab, then click `New...`
 Under `Program/script` input the path to python found earlier
 
 Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\username\.metaMMA\updater.py"` (make sure it is wrapped in quotation marks)
+
+Click `ok` and `ok`
 
 ## Step 7
 If you don't read and understand the first two [[FAQ]]s, you're gonna have a bad time.
