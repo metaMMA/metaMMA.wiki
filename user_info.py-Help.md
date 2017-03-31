@@ -2,7 +2,7 @@
 
 `MMA`
  * Two possible values. `0` or `1`.
- * If you want all MMA events placed in [one directory](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA1.png), it should look like `MMA = 1`.
+ * If you want all MMA events placed in [one directory](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA1.png), it should look like `MMA = 1`
  * If you want each MMA event placed in it's [own promotion directory](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA0.png), it should look like `MMA = 0`
 
 `mma_destination`
@@ -20,42 +20,42 @@
 `MMA_PROMOTION_DESTINATION` x 8
  * If you changed `MMA = 1`, then you can ignore these 8 variables.
  * If you changed `MMA = 0`, and you changed an `MMA_PROMOTION_NAME` variable to `1`, then you must update each path.
- * This is the path to the individual MMA promotion directory 
- * Directories for each event will be moved here, including the video files and metadata
+ * This is the path to the individual MMA promotion directory.
+ * Directories for each event will be moved here, including the video files and metadata.
  * Each `MMA_PROMOTION_DESTINATION` path must be a [child](http://www.computerhope.com/jargon/p/parechil.htm) of `mma_destination`
  * Linux example `ufc_destination = '/mnt/2.0TB/MMA/UFC/'`
  * OSX example `'ufc_destination = '/Users/username/Videos/MMA/UFC/'`
  * Windows example `'C:\\Users\\username\\MMA\\UFC\\'`
 
 `tmp_dir`
- * This is a path to a directory that plex does not index/scan
- * This directory must be on the same drive as you destination directories
+ * This is a path to a directory that plex does not index/scan.
+ * This directory must be on the same drive as you destination directories.
  * This directory must NOT be used by other programs (don't use any existing `tmp` directories)
  * Linux example `tmp_dir = '/mnt/2.0TB/MMAvideos/tmp/'`
  * OSX example `tmp_dir = '/Users/username/MMAvideos/tmp/'`
  * Windows example `tmp_dir = 'C:\\Users\\username\\MMAvideos\\tmp\\'`
 
 `done_dir`
- * This is the path to directory containing the completed MMA event video files
- * Video files in progress must be in a separate directory and only moved to this location upon completion
- * Files in this directory will be moved upon scanning by this program
+ * This is the path to directory containing the completed MMA event video files.
+ * Video files in progress must be in a separate directory and only moved to this location upon completion.
+ * Files in this directory will be moved upon scanning by this program.
  * Linux example `done_dir = '/mnt/2.0TB/MMAdone/'`
  * OSX example `done_dir = '/Users/username/Videos/done/'`
  * Windows example `done_dir = 'C:\\Users\\username\\done\\'`
 
 `plex_username`
- * This is the username used to login to your plex account
+ * This is the username used to login to your plex account.
  * Example `plex_username = 'AzureDiamond'`
 
 `plex_password`
- * This is the password that corresponds to your plex username
+ * This is the password that corresponds to your plex username.
  * Example `plex_password = 'hunter2'`
 
 `plex_ip`
- * This is the IP address of the computer/server that is running the plex media server software
- * If you don't know the IP address you can find it
+ * This is the IP address of the computer/server that is running the plex media server software.
+ * If you don't know the IP address you can find it.
  * Linux: open a terminal and enter `ip addr show` - it should be next to `inet`
- * Altenative linux: open a terminal and enter `hostname -I` - it should return the correct value
+ * Altenative linux: open a terminal and enter `hostname -I` - it should return the correct value.
  * OSX: See [link](http://lifehacker.com/5833108/how-to-find-your-local-and-external-ip-address)
  * Example `plex_ip = '192.168.255.255'`
 
