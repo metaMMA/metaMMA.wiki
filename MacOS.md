@@ -1,4 +1,4 @@
-## Step 1: Install Python 3 (any version)
+## Step 1: Install Python 3.0+
  * Any version of python3 is required. [Download](https://www.python.org/downloads/) and install python3 through the website. Otherwise follow the instruction below to determine if it already installed.
 
 Check if you already have python3 installed. Open a terminal and input:
