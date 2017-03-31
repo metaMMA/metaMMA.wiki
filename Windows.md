@@ -23,7 +23,7 @@ Open a command prompt. Make sure it has opened in your home directory (ususally 
 ## Step 3: Update information about your setup
  * For more information about this file check out [[user_info.py Help]]
 
-Open `user_info.py` in your favorite text editor (notepad.exe works well). The file will be in `C:\Users\YOUR_USERNAME\.metaMMA\`.
+Open `user_info.py` in your favorite text editor (notepad.exe works well). The file will be in `C:\Users\YOUR_USERNAME\.metaMMA\`
 
 Update all of the information and save.
 
@@ -74,6 +74,8 @@ On the right side, click `Create Task...`
 
 On the `General` tab, name the task `mover` and add `mover` to description box. Then click `Run whether user is logged on or not`
 
+Click `Do not store password`
+
 Click on the `Triggers` tab, and click `New...`
 
 Click `Daily`
@@ -92,7 +94,41 @@ Next to `Add arguments (optional):` add the path to the metaMMA script. It shoul
 
 We will repeat most of these steps for both `meta.py` and `updater.py`
 
-Create a new task for each script and run `meta.py` once daily at 12:01:00 AM, and update.py once daily at 02:01:00 PM
+On the right side, click `Create Task...`
+
+On the `General` tab, name the task `meta` and add `meta` to description box. Then click `Run whether user is logged on or not`
+
+Click `Do not store password`
+
+Click on the `Triggers` tab, and click `New...`
+
+Click `Daily`
+
+Next to `Start` change the time to `12:01:00 AM`
+
+Click `Actions` tab, then click `New...`
+
+Under `Program/script` input the path to python found earlier
+
+Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\username\.metaMMA\meta.py"` (make sure it is wrapped in quotation marks)
+
+On the right side, click `Create Task...`
+
+On the `General` tab, name the task `updater` and add `updater` to description box. Then click `Run whether user is logged on or not`
+
+Click `Do not store password`
+
+Click on the `Triggers` tab, and click `New...`
+
+Click `Daily`
+
+Next to `Start` change the time to `02:01:00 PM`
+
+Click `Actions` tab, then click `New...`
+
+Under `Program/script` input the path to python found earlier
+
+Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\username\.metaMMA\updater.py"` (make sure it is wrapped in quotation marks)
 
 ## Step 7
 If you don't read and understand the first two [[FAQ]]s, you're gonna have a bad time.
