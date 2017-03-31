@@ -3,7 +3,7 @@ Check if you already have Python 3.0+ installed. Open a terminal and input:
 
 `which -a python3`
 
-If you do not receive a response, then follow the instruction found here. [Installing Python 3 on Mac OS X](http://docs.python-guide.org/en/latest/starting/install3/osx/). [Download link](https://www.python.org/downloads/). Once it's installed in the terminal input:
+If you do not receive a response, then follow the instruction [found here](http://docs.python-guide.org/en/latest/starting/install3/osx/). Once it's installed in the terminal input:
 
 `which -a python3`
 
