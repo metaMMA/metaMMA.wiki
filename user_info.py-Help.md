@@ -62,4 +62,5 @@
 
 `mma_lib`
  * This is the name that you have given the library of MMA videos on your plex media server.
- * In [this image](https://github.com/metaMMA/metaMMA/blob/master/github_images/plex_dashboard.png), it can be seen on the left side of the screen, below `Playlists` and above `Movies`
+ * In [this image](https://github.com/metaMMA/metaMMA/blob/master/github_images/plex_dashboard.png), it can be seen on the left side of the screen. It is named `MMA` and is shown below `Playlists` and above `Movies`
+ * Example `mma_lib = 'MMA'`
