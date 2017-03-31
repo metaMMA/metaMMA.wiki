@@ -70,7 +70,7 @@ Input:
 
 The output is the location of python3. You will need this for the next step. 
 Replace `/usr/bin/python3` below with the output from `which python3`
-Replace `USERNAME_HERE` with your username.
+Replace `YOUR_USERNAME` with your username.
 
 In the terminal input:
 
