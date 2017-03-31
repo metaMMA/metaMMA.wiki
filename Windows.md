@@ -3,7 +3,7 @@ Check if you already have python3 installed. Open `command prompt` and input:
 
 `py -3 --version`
 
-+ `Enter`
+Hit `Enter`
 
 If you get a version number as a response, move on to step 2. If you do not receive a response or receive an error, then follow the instruction found here. [How to Install Python on Windows](https://www.howtogeek.com/197947/how-to-install-python-on-windows/) Any version of Python 3.0+ is required. [Download link](https://www.python.org/downloads/)
 
@@ -11,7 +11,7 @@ Once installed, in `command prompt` input:
 
 `py -3 --version`
 
-+ `Enter`
+Hit `Enter`
 
 to make sure Python is installed.
 
@@ -20,7 +20,7 @@ Check if you already have Git installed. Open `command prompt` and input:
 
 `git --version`
 
-+ `Enter`
+Hit `Enter`
 
 If you get a version number as a response, move on to step 3. If you do not receive a response or receive an error,  then install [Git](https://git-scm.com/), by downloading and running the installer. If you aren't planning on using Git frequently, you can hit the `next` button each time until the `install` button appears, then hit `install`
 
@@ -39,7 +39,7 @@ Once installed, in `command prompt` input:
 
 `git --version`
 
-+ `Enter`
+Hit `Enter`
 
 to make sure git is installed.
 
@@ -48,15 +48,15 @@ Open a command prompt. Make sure it has opened in your home directory (usually `
 
 `mkdir .metaMMA`
 
-+ `Enter`
+Hit `Enter`
 
 `cd .metaMMA/`
 
-+ `Enter`
+Hit `Enter`
 
 `git clone https://github.com/metaMMA/metaMMA.git`
 
-+ `Enter`
+Hit `Enter`
 
 ## Step 4: Update information about your setup
  * For more information about this file check out [[user_info.py Help]]
@@ -69,7 +69,7 @@ To check that user_info.py has been properly updated, in the command prompt inpu
 
 `py -3 user_info.py`
 
-+ `Enter`
+Hit `Enter`
 
 It will return nothing if everything is formatted correctly, or return an error message with instructions on how to fix.
 
@@ -77,7 +77,7 @@ If you made a mistake in the user_info.py file, open the file in a text editor t
 
 `py -3 user_info.py`
 
-+ `Enter`
+Hit `Enter`
 
 to make sure the errors have been corrected.
 
@@ -86,19 +86,19 @@ In the command prompt input:
 
 `py -3 setup.py`
 
-+ `Enter`
+Hit `Enter`
 
 `py -3 meta.py`
 
-+ `Enter`
+Hit `Enter`
 
 `py -3 mover.py`
 
-+ `Enter`
+Hit `Enter`
 
 `py -3 updater.py`
 
-+ `Enter`
+Hit `Enter`
 
 NOTE: setup.py will run for up to 25 seconds per MMA promotion on the first run, because it has a delay built in to prevent overloading servers with requests.
 
@@ -109,21 +109,21 @@ In command prompt input:
 
 `python.exe`
 
-+ `Enter`
+Hit `Enter`
 
 `import os, sys`
 
-+ `Enter`
+Hit `Enter`
 
 `os.path.dirname(sys.executable)`
 
-+ `Enter`
+Hit `Enter`
 
 The output is the location of python3. You will need this for later in this step. Type:
 
 `Ctrl+z`
 
-+ `Enter` to exit python
+Hit `Enter` to exit python
 
 In the instructions below, if you see `YOUR_USERNAME`, replace it with your actual username. Go to the `start menu` and type in `Task Scheduler` and open the program.
 
