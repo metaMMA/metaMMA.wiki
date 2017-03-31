@@ -116,7 +116,7 @@ Click `Actions` tab, then click `New...`
 
 Under `Program/script` input the path to python found earlier
 
-Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\username\.metaMMA\mover.py"` (make sure it is wrapped in quotation marks)
+Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\YOUR_USERNAME\.metaMMA\mover.py"` (make sure it is wrapped in quotation marks)
 
 Click `ok` and `ok`
 
@@ -140,7 +140,7 @@ Click `Actions` tab, then click `New...`
 
 Under `Program/script` input the path to python found earlier
 
-Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\username\.metaMMA\meta.py"` (make sure it is wrapped in quotation marks)
+Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\YOUR_USERNAME\.metaMMA\meta.py"` (make sure it is wrapped in quotation marks)
 
 Click `ok` and `ok`
 
@@ -162,7 +162,7 @@ Click `Actions` tab, then click `New...`
 
 Under `Program/script` input the path to python found earlier
 
-Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\username\.metaMMA\updater.py"` (make sure it is wrapped in quotation marks)
+Next to `Add arguments (optional):` add the path to the metaMMA script. It should be `"C:\Users\YOUR_USERNAME\.metaMMA\updater.py"` (make sure it is wrapped in quotation marks)
 
 Click `ok` and `ok`
 
