@@ -11,7 +11,7 @@ If you do not receive a response, then follow the instruction found here. [Insta
 
 Install [GIT](https://git-scm.com/)
 
-Open a terminal and input:
+Open a terminal (make sure it has opened in your home directory) and input:
 
 `mkdir .metaMMA`
 
@@ -20,17 +20,11 @@ Open a terminal and input:
 `git clone https://github.com/metaMMA/metaMMA.git`
 
 ## Step 3: Update information about your setup
- * For more information about this file check out [[User Info Help]]
+ * For more information about this file check out [[user_info.py Help]]
 
 Open `user_info.py` in your favorite text editor. The file will be in `Users/YOUR_USERNAME/.metaMMA/`.
 
 Update all of the information and save.
-
-Protect the file that will contain your plex login credentials. In the terminal input:
-
-`sudo chown root:root user_info.py`
-
-`sudo chmod 700 user_info.py`
 
 To check that user_info.py has been properly updated, in the terminal input:
 
@@ -38,50 +32,53 @@ To check that user_info.py has been properly updated, in the terminal input:
 
 It will return nothing if everything is formatted correctly, or return an error message with instructions on how to fix.
 
-If you made a mistake in the user_info.py file, you can edit by retaking ownership of the file. In the terminal input:
+If you made a mistake in the user_info.py file, open the file in a text editor to make the necessary corrections. In the terminal input:
 
-`sudo chown YOUR_USERNAME:YOUR_USERNAME user_info.py`
+`python3 user_info.py`
 
-then open the file in a text editor to make the necessary corrections. Afterwards, protect the file again. In the terminal input:
+to make sure the errors have been corrected.
 
-`sudo chown root:root user_info.py`
+## Step 4: Run the set-up script
+In the terminal nput:
 
-## Step 4: Run the set-up scripts
+`python3 setup.py` 
 
-In the terminal input:
-
-`python3 UFC.py` 
-
-NOTE: UFC.py will run for up to 6 minutes on this first run, because it has a delay built in to prevent overloading servers with requests.
-
-If, and only if, you changed the `bellator` variable to `1` in step 3, then input:
-
-`python3 Bellator.py` 
-
-NOTE: Bellator.py will run for up to 6 minutes on this first run, because it has a delay built in to prevent overloading servers with requests.
+NOTE: setup.py will run for up to 25 seconds per MMA promotion on the first run, because it has a delay built in to prevent overloading servers with requests.
 
 If you receive an error message while running either of the two previous commands, please copy the message and open an 'issue' on this page or email it to me.
 
 ## Step 5: Set-up the script automation
+Input:
+
+`which python3`
+
+The output is the location of python3. You will need this for the next step. 
+Replace `/usr/bin/python3` below with the output from `which python3`
+Replace `USERNAME_HERE` with your username.
 
 In the terminal input:
 
-`which -a python3`
-
-The output is the location of python3. You will need this for the next step. In the terminal input:
+`export EDITOR=nano`
 
 `crontab -e`
 
-Press the `down` arrow to move the the bottom of the document. Input:
+If this is the first time opening crontab, you can select a default text editor (nano is the easiest).
+It will look like [this](https://www.howtogeek.com/wp-content/uploads/2011/12/2011-12-22-14h26_41.png)
 
-`*/21 0-4 * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/UFC.py`
+Press the `down` arrow to move the the very bottom of the document. Input:
 
-`*/5 * * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/UFCmover.py`
+`1 0 * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/meta.py`
 
-`*/26 0-4 * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/Bellator.py`
+`*/5 * * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/mover.py`
 
-`*/6 * * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/BellatorMover.py`
+`1 14 * * * /usr/bin/python3 /Users/USERNAME_HERE/.metaMMA/updater.py`
 
-Replace `/usr/bin/python3` with the output from `which python3`
+Then input (if using nano):
 
-Replace `USERNAME_HERE` with your username. Then in the terminal input:
+`ctrl+x`
+
+to save the changes, then
+
+`y`
+
+and hit `enter` to confirm and exit.
