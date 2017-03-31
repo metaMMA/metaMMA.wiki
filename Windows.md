@@ -87,12 +87,11 @@ In command prompt input:
 
 `os.path.dirname(sys.executable)`
 
-The output is the location of python3. You will need this for the next step. 
-Type:
+The output is the location of python3. You will need this for later in this step. Type:
 
 `Ctrl+z` and hit `Enter` to exit python
 
-Go to the start menu and type in `Task Scheduler` and open the program.
+In the instructions below, if you see `YOUR_USERNAME`, replace it with your actual username. Go to the `start menu` and type in `Task Scheduler` and open the program.
 
 ### mover.py task
 ***
