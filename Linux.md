@@ -96,3 +96,7 @@ to save the changes, then
 `y`
 
 and hit `enter` to confirm and exit.
+
+
+## Step 7
+If you don't read and understand the first two [[FAQ]]s, you're gonna have a bad time.
