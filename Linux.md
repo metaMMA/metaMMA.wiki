@@ -44,16 +44,24 @@ and hit `enter` to confirm and exit. To check that user_info.py has been properl
 
 `python3 user_info.py`
 
-It will return nothing if everything is formatted correctly, or return an error message with instructions on how to fix
+It will return nothing if everything is formatted correctly, or return an error message with instructions on how to fix. Fix any error, and test to make sure they have been corrected.
+
+`python3 user_info.py`
 
 ## Step 5: Run the set-up script
 Input:
 
-`python3 setup.py` 
+`python3 setup.py`
+
+`python3 meta.py` 
+
+`python3 mover.py` 
+
+`python3 updater.py`  
 
 NOTE: setup.py will run for up to 25 seconds per MMA promotion on the first run, because it has a delay built in to prevent overloading servers with requests.
 
-If you receive an error message while running either of the two previous commands, please copy the message and open an 'issue' on this page or email it to me.
+If you receive an error message while running any of the four previous commands, please copy the message and open an 'issue' on this page or email it to me.
 
 ## Step 6: Set-up the script automation
 Input:
