@@ -4,5 +4,6 @@
  * [[Windows]]
 
 ## Other
- * [[User Info Help]]
+ * [[user_info.py Help]]
  * [[FAQ]]
+ * [[Screenshots]]
