@@ -2,8 +2,8 @@
 
 `MMA`
  * Two possible values. `0` or `1`.
- * If you want all MMA events placed in [one directory](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA1.png), change `MMA` to `1`.
- * If you want each MMA event placed in it's [own promotion directory](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA0.png), change `MMA` to `0`
+ * If you want all MMA events placed in [one directory](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA1.png), it should look like `MMA = 1`.
+ * If you want each MMA event placed in it's [own promotion directory](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA0.png), it should look like `MMA = 0`
 
 `mma_destination`
  * This is the path to the directory that will contain all MMA event files and directories.
