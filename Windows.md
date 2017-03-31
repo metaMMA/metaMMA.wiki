@@ -36,7 +36,7 @@ Once installed, in `command prompt` input:
 to make sure git is installed.
 
 ## Step 3: Download the metaMMA files
-Open a command prompt. Make sure it has opened in your home directory (usually C:\Users\username\) and input:
+Open a command prompt. Make sure it has opened in your home directory (usually `C:\Users\YOUR_USERNAME\`) and input:
 
 `mkdir .metaMMA`
 
