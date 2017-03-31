@@ -16,6 +16,7 @@
 `MMA_PROMOTION_NAME` x 8
  * As of version 0.3, there are 8 differrent MMA promotions available.
  * If you would like this program attempt to scrape metadata for a promotion, change it's variable to `1`, otherwise leave it `0`
+ * Example `UFC = 1`
 
 `MMA_PROMOTION_DESTINATION` x 8
  * If you changed `MMA = 1`, then you can ignore these 8 variables.
