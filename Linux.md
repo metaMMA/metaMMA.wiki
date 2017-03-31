@@ -17,7 +17,7 @@ If you do not receive a response, then input:
 `sudo apt-get install git-all`
 
 ## Step 3: Download the files
-Open a terminal (make sure it has opened in your home directory) and input:
+Open a terminal. Make sure it has opened in your home directory (usually `/home/USERNAME_HERE/`) and input:
 
 `mkdir .metaMMA`
 
@@ -32,15 +32,11 @@ Open `user_info.py` in your favorite text editor. We will use nano.
 
 `sudo nano user_info.py` 
 
-Update all of the information. Then input:
+Update all of the information. To exit, save and confirm in nano, input:
 
-`ctrl+x`
+`Ctrl+x` then `y` Hit `Enter`
 
-to save the changes, then
-
-`y`
-
-and hit `enter` to confirm and exit. To check that user_info.py has been properly updated, input:
+ To check that user_info.py has been properly updated, input:
 
 `python3 user_info.py`
 
@@ -89,13 +85,7 @@ Press the `down` arrow to move the the very bottom of the document. Input:
 
 Then input (if using nano):
 
-`ctrl+x`
-
-to save the changes, then
-
-`y`
-
-and hit `enter` to confirm and exit.
+`Ctrl+x` then `y` Hit `Enter` to exit, save and confirm.
 
 
 ## Step 7
