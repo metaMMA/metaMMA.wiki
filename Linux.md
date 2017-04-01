@@ -83,6 +83,8 @@ Press the `down` arrow to move the the very bottom of the document. Input:
 
 `1 14 * * * /usr/bin/python3 /home/USERNAME_HERE/.metaMMA/updater.py`
 
+ * Note: the first two lines above are necessary for the program to work, and the third line is highly recommended, but not necessary.
+
 Then input (if using nano):
 
 `Ctrl+x` then `y` Hit `Enter` to exit, save and confirm.
