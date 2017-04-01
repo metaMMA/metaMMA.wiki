@@ -127,7 +127,7 @@ Hit `Enter` to exit python
 
 In the instructions below, if you see `YOUR_USERNAME`, replace it with your actual username. Go to the `start menu` and type in `Task Scheduler` and open the program.
 
-### mover.py task
+### mover.py task (this is necessary for the program to work)
 ***
 On the right side, click `Create Task...`
 
@@ -155,7 +155,7 @@ Click `ok` and `ok`
 
 We will repeat most of these steps for both `meta.py` and `updater.py`
 
-### meta.py task
+### meta.py task (this is necessary for the program to work)
 ***
 On the right side, click `Create Task...`
 
@@ -177,7 +177,7 @@ Next to `Add arguments (optional):` add the path to the metaMMA script. It shoul
 
 Click `ok` and `ok`
 
-### updater.py task (Recommended, you can skip this if you don't want new versions with more features/fixes)
+### updater.py task (this is highly recommended, but not necessary for the program to work)
 ***
 On the right side, click `Create Task...`
 
