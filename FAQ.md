@@ -1,5 +1,3 @@
-# FAQ
-***
 ## Why did metaMMA copy and rename the wrong video file?
 
  It is very important that video files matching the naming style of the event are not placed in your `done_dir` 
