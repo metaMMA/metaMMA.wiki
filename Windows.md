@@ -177,7 +177,7 @@ Next to `Add arguments (optional):` add the path to the metaMMA script. It shoul
 
 Click `ok` and `ok`
 
-### updater.py task
+### updater.py task (Recommended, you can skip this if you don't want new versions with more features/fixes)
 ***
 On the right side, click `Create Task...`
 
