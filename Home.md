@@ -1,5 +1,5 @@
 ## Installation
- * [[Linux]]
+ * [[Linux/Pi]]
  * [[MacOS]]
  * [[Windows]]
 
