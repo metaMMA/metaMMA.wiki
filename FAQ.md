@@ -1,11 +1,11 @@
 ## Why did metaMMA copy and rename the wrong video file?
-It is very important that video files matching the naming style of the event are not placed in your `done_dir`
+It is very important that video files matching the naming style of the event are not placed in your [`done_dir`](https://github.com/metaMMA/metaMMA/wiki/user_info.py-Help#done_dir)
 
 Files, such as `UFC 165: Jones vs. Gustafsson Best Highlights` will be copied and renamed because it matches 
 
 `UFC 165: Jones vs. Gustafsson` 
 
-metaMMA filters out common words (see below for a list) to prevent this from happening, but some files can slip through. If you are using an RSS feed to download the files, it is best to use [regex](http://www.regular-expressions.info/tutorial.html) exclusions in your torrent downloading program to exclude certain files from being moved to your `done_dir` 
+metaMMA filters out common words (see below for a list) to prevent this from happening, but some files can slip through. If you are using an RSS feed to download the files, it is best to use [regex](http://www.regular-expressions.info/tutorial.html) exclusions in your torrent downloading program to exclude certain files from being moved to your [`done_dir`](https://github.com/metaMMA/metaMMA/wiki/user_info.py-Help#done_dir)
 ***
 ## Do you have any suggested regex patterns to use?
 For a UFC RSS feed, try adding the following to the exclusions `(Weigh-In|dana|breakdown|the.fly|inside|road|vlog|Now|countdown|history|post.fight|press.conference|greatest.fighters)`
