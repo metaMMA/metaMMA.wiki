@@ -32,4 +32,3 @@ We plan on adding support for additional MMA promotions. Due to the format of th
 ## Why are the posters for the some MMA events generic and not the official poster?
 
 Currently there are no reliable sources of event posters for some of the promotions (e.g. Bellator). Poster images must be available in the same place on the morning of the event. If you know of a reliable online source of official  events posters, feel free to [email a link](mailto:metaMMAproject@gmail.com) to `metaMMAproject@gmail.com`
-***
