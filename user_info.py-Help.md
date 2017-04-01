@@ -2,12 +2,12 @@
 
 ### `MMA`
  * Two possible values. `0` or `1`.
- * If you want all MMA events placed in [one directory](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA1.png), it should look like `MMA = 1`
- * If you want each MMA event placed in it's [own promotion directory](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA0.png), it should look like `MMA = 0`
+ * If you want all MMA events placed in [one directory](https://raw.githubusercontent.com/metaMMA/metaMMA/master/github_images/varMMA1.png), it should look like `MMA = 1`
+ * If you want each MMA event placed in it's [own promotion directory](https://raw.githubusercontent.com/metaMMA/metaMMA/master/github_images/varMMA0.png), it should look like `MMA = 0`
 
 ### `mma_destination`
  * This is the path to the directory that will contain all MMA event files and directories.
- * `mma_destination` is set to `/mnt/2.0TB/MMA/` in both the `MMA = 1` [example](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA1.png), and the `MMA = 0` [example](https://github.com/metaMMA/metaMMA/blob/master/github_images/varMMA0.png)
+ * `mma_destination` is set to `/mnt/2.0TB/MMA/` in both the `MMA = 1` [example](https://raw.githubusercontent.com/metaMMA/metaMMA/master/github_images/varMMA1.png), and the `MMA = 0` [example](https://raw.githubusercontent.com/metaMMA/metaMMA/master/github_images/varMMA0.png)
  * Linux example `mma_destinaion = '/mnt/2.0TB/MMA/'`
  * macOS example `mma_destination = '/Users/username/Videos/MMA/'`
  * Windows example `mma_destination = 'C:\\Users\\username\\MMA\\'`
@@ -62,5 +62,5 @@
 
 ### `mma_lib`
  * This is the name that you have given the library of MMA videos on your plex media server.
- * In [this image](https://github.com/metaMMA/metaMMA/blob/master/github_images/plex_dashboard.png), it can be seen on the left side of the screen. It is named `MMA` and is shown below `Playlists` and above `Movies`
+ * In [this image](https://raw.githubusercontent.com/metaMMA/metaMMA/master/github_images/plex_dashboard.png), it can be seen on the left side of the screen. It is named `MMA` and is shown below `Playlists` and above `Movies`
  * Example `mma_lib = 'MMA'`
