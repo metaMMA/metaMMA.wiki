@@ -44,6 +44,12 @@
  * macOS example `done_dir = '/Users/username/Videos/done/'`
  * Windows example `done_dir = 'C:\\Users\\username\\done\\'`
 
+### `refresh_plex`
+ * Two possible values. `0` or `1`.
+ * If you are using this program with a Plex Media Server, change this the `refresh_plex = 1`
+ * If you are not using this program with a Plex Media Server, change this the `refresh_plex = 0`
+ * Note: You can use both Plex and KODI simultaneously 
+
 ### `plex_username`
  * This is the username used to login to your plex account.
  * Example `plex_username = 'AzureDiamond'`
@@ -59,6 +65,12 @@
  * Altenative linux: open a terminal and enter `hostname -I` - it should return the correct value.
  * macOS: See [link](http://lifehacker.com/5833108/how-to-find-your-local-and-external-ip-address)
  * Example `plex_ip = '192.168.255.255'`
+
+### `refresh_kodi`
+ * Two possible values. `0` or `1`.
+ * If you are using this program with KODI, change this the `refresh_kodi = 1`
+ * If you are not using this program with KODI, change this the `refresh_kodi = 0`
+ * Note: You can use both Plex and KODI simultaneously 
 
 ### `mma_lib`
  * This is the name that you have given the library of MMA videos on your plex media server.
