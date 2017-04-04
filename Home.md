@@ -2,6 +2,8 @@
  * [[Linux & Pi]]
  * [[MacOS]]
  * [[Windows]]
+ * [[.nfo Importer]] (for Plex)
+ * [[Texture Cache]] (for KODI)
 
 ## Other
  * [[user_info.py Help]]
