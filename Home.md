@@ -2,7 +2,7 @@
  * [[Linux & Pi]]
  * [[MacOS]]
  * [[Windows]]
- * [[.nfo Importer]] (for Plex)
+ * [[XBMC .nfo Importer]] (for Plex)
  * [[Texture Cache]] (for KODI)
 
 ## Other
