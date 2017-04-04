@@ -3,7 +3,7 @@
  * [[MacOS]]
  * [[Windows]]
  * [[XBMC .nfo Importer]] (for Plex)
- * [[Texture Cache]] (for KODI)
+ * [[Texture Cache Maintenance Utility]] (for KODI)
 
 ## Other
  * [[user_info.py Help]]
