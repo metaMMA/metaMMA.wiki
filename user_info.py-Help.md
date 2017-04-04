@@ -23,7 +23,7 @@
  * If you changed `MMA = 0`, and you changed an `MMA_PROMOTION_NAME` variable to `1`, then you must update each path.
  * This is the path to the individual MMA promotion directory.
  * Directories for each event will be moved here, including the video files and metadata.
- * Each `MMA_PROMOTION_DESTINATION` path must be a [child](http://www.computerhope.com/jargon/p/parechil.htm) of `mma_destination`
+ * Each `MMA_PROMOTION_destination` path must be a [child](http://www.computerhope.com/jargon/p/parechil.htm) of `mma_destination`
  * Linux example `ufc_destination = '/mnt/2.0TB/MMA/UFC/'`
  * macOS example `'ufc_destination = '/Users/username/Videos/MMA/UFC/'`
  * Windows example `'C:\\Users\\username\\MMA\\UFC\\'`
