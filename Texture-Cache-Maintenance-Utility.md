@@ -2,7 +2,7 @@ Link for any and all information about [Texture Cache Maintenance Utility](http:
 
 # How to Install
 ## Step 1: Download program from Github
-Right click this [link]https://raw.github.com/MilhouseVH/texturecache.py/master/texturecache.py) and click `Save As...` or `Save Link As...` to download program from [Github](https://github.com/MilhouseVH/texturecache.py)
+Right click this [link](https://raw.github.com/MilhouseVH/texturecache.py/master/texturecache.py) and click `Save As...` or `Save Link As...` to download program from [Github](https://github.com/MilhouseVH/texturecache.py)
 
 ## Step 2: Move the program
 The Program is a file named `texturecache.py`
