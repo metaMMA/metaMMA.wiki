@@ -11,6 +11,9 @@ metaMMA filters out common words (see below for a list) to prevent this from hap
 For a UFC RSS feed, try adding the following to the exclusions `(Weigh-In|dana|breakdown|the.fly|inside|road|vlog|Now|countdown|history|post.fight|press.conference|greatest.fighters)`
 For a One Championship RSS feed, try adding `preview` to the exclusions. There isn't a need to add regex exclusions for other promos, yet.
 ***
+## Why is the metaMMA not working?
+There are many reason why the program might not be working. First go to the `.MMA` directory. There should be 4 files, all ending in `.txt`. If there is a 5th file that ends with `.running`, check the creation time of the file. This file should only exist while the program is actively retrieving meta-data, updating the software or moving/renaming a file. The creation time should be no longer than 25 minutes or so (depending on speed of your hard drive). If it is older than 25 minutes, open `log.txt`, copy the log information for the last 24 hours and [create a new issue](https://github.com/metaMMA/metaMMA/issues) on github. If you don't have a github account, you can [easily join](https://github.com/join). Or if you must, you can email the log to `metaMMAproject@gmail.com`
+***
 ## Which MMA promotions work with this program?
 As of v0.3.13 (alphabetically)
  * Bellator MMA
