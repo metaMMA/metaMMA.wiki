@@ -12,7 +12,7 @@ For a UFC RSS feed, try adding the following to the exclusions `(Weigh-In|dana|b
 For a One Championship RSS feed, try adding `preview` to the exclusions. There isn't a need to add regex exclusions for other promos, yet.
 ***
 ## Which MMA promotions work with this program?
-As of v0.3.7 (alphabetically)
+As of v0.3.13 (alphabetically)
  * Bellator MMA
  * Glory (kickboxing)
  * Invicta FC
