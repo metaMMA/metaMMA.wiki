@@ -102,7 +102,7 @@ Hit `Enter`
 
 NOTE: setup.py will run for up to 25 seconds per MMA promotion on the first run, because it has a delay built in to prevent overloading servers with requests.
 
-If you receive an error message while running any of the four previous commands, please copy the message and open an 'issue' on this page or [send an email](mailto:metaMMAproject@gmail.com) to `metaMMAproject@gmail.com`
+If you receive an error message while running any of the four previous commands, please copy the message and open an [new issue](https://github.com/metaMMA/metaMMA/issues) on github. If you don't have a github account, you can [easily join](https://github.com/join). Or if you must, you can [send an email](mailto:metaMMAproject@gmail.com) with attached log file to `metaMMAproject@gmail.com`
 
 ## Step 6: Set-up the script automation
 In command prompt input:
