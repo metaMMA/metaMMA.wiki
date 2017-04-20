@@ -14,7 +14,7 @@
  * NOTE: All windows paths require a double backslash `\\`, in place of each single backslash `\`
 
 ### `MMA_PROMOTION_NAME_HERE` x 8
- * As of version 0.3.1, there are 8 differrent MMA promotions available.
+ * As of version 0.3.13, there are 8 differrent MMA promotions available.
  * If you would like this program attempt to scrape metadata for a promotion, change it's variable to `1`, otherwise leave it `0`
  * Example `UFC = 1`
 
