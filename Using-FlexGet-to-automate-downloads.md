@@ -20,7 +20,7 @@ Some private torrent/usenet indexers and public torrent indexers use CloudFlare/
  - Navigate to the [directory containing the cookie file](http://kb.mozillazine.org/Profile_folder_-_Firefox) and copy `cookies.sqlite` to `/home/USERNAME/.flexget/` on linux, `/Users/USERNAME/.flexget/` on macOS, or `C:\Users\USERNAME\.flexget\` on windows. This directory may need to be created if it hasn't already.
 
 ## 5. Change the FlexGet configuration file
-The configuration file will need to be changed so that the desired MMA events will be downloaded and sent to the correct download client. See this link for an example configuration using Deluge as the download client.
+The configuration file will need to be changed so that the desired MMA events will be downloaded and sent to the correct download client. See [this link](https://flexget.com/Cookbook/Users/metaMMA) for an example configuration using Deluge as the download client.
 
 ## 6. Schedule FlexGet to run automatically
 Please review any rules/restriction on how frequently an RSS feed can be refreshed from the indexer before proceeding. Usually, 30 minutes is a good setting for most sites. Many sites will ban anyone  updating more frequently than every 15 minutes.
