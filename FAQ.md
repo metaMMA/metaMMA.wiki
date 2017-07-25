@@ -5,11 +5,22 @@ Files, such as `UFC 165: Jones vs. Gustafsson Best Highlights` will be copied an
 
 `UFC 165: Jones vs. Gustafsson` 
 
-metaMMA filters out common words (see below for a list) to prevent this from happening, but in rare instances some files can slip through. If you are using an RSS feed to download the files, it is best to use [regex](http://www.regular-expressions.info/tutorial.html) exclusions in your torrent downloading program to exclude certain files from being moved to your [`done_dir`](https://github.com/metaMMA/metaMMA/wiki/user_info.py-Help#done_dir)
+metaMMA filters out common words (see below for a list) to prevent this from happening, but in rare instances some files can slip through. 
+***
+## How can I automate the downloading of MMA video files?
+There are two ways to automate downloading. 1) using an RSS feed is the simplest, but often downloads duplicates of the same file and can break when a website uses CloudFlare/CAPTCHA. 2) using [FlexGet](https://flexget.com/) requires installing an additional program, but prevents duplicate downloads and can help with RSS issues related to CloudFlare/CAPTCHA.
+***
+## How can I automate downloads using an FlexGet?
+Coming soon.
+***
+## How can I automate downloads using an RSS feed?
+First, see "Broad-catching (RSS)" on [this chart](https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients#Features_II) to determine if your client supports RSS. It is best to use [regex](http://www.regular-expressions.info/tutorial.html) exclusions in your torrent downloading program to exclude certain files from being moved to your [`done_dir`](https://github.com/metaMMA/metaMMA/wiki/user_info.py-Help#done_dir)
 ***
 ## Do you have any suggested regex patterns to use?
-For a UFC RSS feed, try adding the following to the exclusions `(Weigh-In|dana|breakdown|the.fly|inside|road|vlog|Now|countdown|history|post.fight|press.conference|greatest.fighters)`
-For a One Championship RSS feed, try adding `preview` to the exclusions. There isn't a need to add regex exclusions for other promos, yet.
+For a UFC RSS feed, try adding the following to the exclusions 
+`(weigh|embedded|dana|breakdown|the.fly|inside|road|vlog|now|countdown|history|post.fight|press.conference|preview|greatest.fighters|fame)`
+
+For a One Championship RSS feed, try adding `preview` to the exclusions. There isn't a need to add regex exclusions for other promotionss, yet.
 ***
 ## Why is the metaMMA not working?
 There are many reason why the program might not be working. First go to the `.MMA` directory. There should be 4 files, all ending in `.txt`. If there is a 5th file that ends with `.running`, check the creation time of the file. This file should only exist while the program is actively retrieving meta-data, updating the software or moving/renaming a file. The creation time should be no longer than 25 minutes or so (depending on speed of your hard drive). If it is older than 25 minutes, open `log.txt`, copy the log information for the last 24 hours and [create a new issue](https://github.com/metaMMA/metaMMA/issues) on github. If you don't have a github account, you can [easily join](https://github.com/join). Or if you must, you can email the log to `metaMMAproject@gmail.com`
