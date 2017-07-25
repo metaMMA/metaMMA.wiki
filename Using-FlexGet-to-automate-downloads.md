@@ -1,5 +1,3 @@
-# Installing FlexGet
-
 ## 1. \[Optional\] Install Python 2.7
 If using Deluge BitTorrent Client, Python 2.7+ must be installed. Using metaMMA requires python 3.2+. Both versions can be installed on the same system. The download for python 2.7+ can be found [here](https://www.python.org/downloads/)
 
