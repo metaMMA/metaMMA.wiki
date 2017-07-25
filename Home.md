@@ -8,3 +8,4 @@
 ## Other
  * [[user_info.py Help]]
  * [[FAQ]]
+ * [[Using FlexGet to automate downloads]]
