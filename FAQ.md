@@ -14,7 +14,7 @@ There are two ways to automate downloading. 1) using an RSS feed is the simplest
 Coming soon.
 ***
 ## How can I automate downloads using an RSS feed?
-First, see "Broad-catching (RSS)" on [this chart](https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients#Features_II) to determine if your client supports RSS. It is best to use [regex](http://www.regular-expressions.info/tutorial.html) exclusions in your torrent downloading program to exclude certain files from being moved to your [`done_dir`](https://github.com/metaMMA/metaMMA/wiki/user_info.py-Help#done_dir)
+First, see "Broad-catching (RSS)" on [this chart](https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients#Features_II) to determine if your client supports RSS. It is best to use [regex](http://www.regular-expressions.info/tutorial.html) exclusions in your torrent downloading program to exclude certain files from being moved to your [`done_dir`](https://github.com/metaMMA/metaMMA/wiki/user_info.py-Help#done_dir), as this can [cause the wrong files to be copied/renamed](https://github.com/metaMMA/metaMMA/wiki/FAQ#why-did-metamma-copy-and-rename-the-wrong-video-file).
 ***
 ## Do you have any suggested regex patterns to use?
 For a UFC RSS feed, try adding the following to the exclusions 
